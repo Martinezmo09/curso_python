@@ -10,10 +10,12 @@ Consolidar conhecimentos de lógica de programação em Python voltados para tra
 Python 3
 Pandas
 Jupyter Notebook
+
 📁 Estrutura
 ├── notebooks/       # Notebooks com exercícios e exemplos
 ├── datasets/        # Bases de dados utilizadas nos exemplos
 └── README.md
+
 📌 Status
 
 🚧 Em desenvolvimento — repositório atualizado conforme avanço nos estudos.
